@@ -25,6 +25,7 @@ const mxContent = document.querySelector("div#m-x-content");
 //awkwardly terminates question overview
 // removeAIOverView(mxContent);
 
+//removes higher level for question-style ai overviews, removes properly
 const mxAncestor = findTop(mxContent);
 removeAIOverView(mxAncestor);
 
